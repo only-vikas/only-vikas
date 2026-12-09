@@ -374,3 +374,102 @@ Interactive diagnostic & automated control dashboard surfacing emitter-clogging,
 
 ---
 
+
+## `02 // 3D CONTRIBUTION TERMINAL`
+
+GitHub strips JS/CSS from README files, so every "3D" and animated element here runs through pre-rendered SVGs generated on a schedule by GitHub Actions (workflow files are at the bottom of this document) — the isometric skyline, radar, and donut regenerate daily and automatically match your visitor's light/dark theme.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/main/profile-3d-contrib/profile-night-green.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/main/profile-3d-contrib/profile-green-animate.svg"/>
+  <img src="https://raw.githubusercontent.com/only-vikas/only-vikas/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D isometric contribution skyline"/>
+</picture>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=only-vikas&theme=react-dark&bg_color=07090D&color=D9481E&line=F7F7F5&point=FF8C42&area=true&hide_border=true" width="100%" alt="activity graph"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/only-vikas/only-vikas/main/metrics-isocalendar.svg" width="100%" alt="3D isometric calendar"/>
+</div>
+
+<div align="center">
+<img src="https://github-stats-extended.vercel.app/api?username=only-vikas&show_icons=true&theme=transparent&title_color=D9481E&icon_color=D9481E&text_color=F7F7F5&border_color=D9481E&hide_border=false&count_private=true" width="49%" alt="github stats"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=only-vikas&layout=donut-vertical&theme=transparent&title_color=D9481E&text_color=F7F7F5&border_color=D9481E&hide_border=false" width="26%" alt="top languages"/>
+<img src="https://streak-stats.demolab.com/?user=only-vikas&theme=transparent&border=D9481E&background=07090D00&ring=D9481E&fire=FF8C42&currStreakLabel=D9481E&sideLabels=F7F7F5&dates=8B8B8B" width="24%" alt="streak stats"/>
+</div>
+
+<div align="center">
+<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=only-vikas&theme=darkhub&no-frame=true&row=1&column=7&margin-w=8" width="100%" alt="trophies"/>
+</div>
+
+---------------
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # 11:30 PM IST daily
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+
+          -------------------------
+
+          name: 3D Isometric Calendar
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # 11:30 PM IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate 3D Isometric Calendar SVG
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-isocalendar.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+
+          -------------------
