@@ -38,27 +38,50 @@
 
 </div>
 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/output/github-contribution-grid-snake.svg"/>
   <img alt="daily contribution snake" src="https://raw.githubusercontent.com/only-vikas/only-vikas/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </picture>
+</div>
 
 ---
 
-## `01 // WHO I AM`
+## `01 // WHO_AM_I.sh`
 
-```yaml
-engineer:    "Vikas  Kannur"
-location:    "Bagalkot / Bengaluru, Karnataka, India"
-education:   "B.E. Information Science & Engineering — Basaveshwar Engineering College (2023–2027 | CGPA: 8.2)"
-current:     "Team Captain & UI/UX Developer @ Ricoz Innovation (building Telfay)"
-focus:       ["Full-Stack Web Architecture", "Agentic AI (LangGraph & MCP)", "Swiss-Industrial UI/UX", "Java DSA"]
-highlights:
-  - "1st Place among 200+ participants — Web Sprint Hackathon (Innovatex 4.0, Presidency University)"
+<p align="left">
+<img src="https://img.shields.io/badge/-%20-FF5F56?style=flat-square" height="13"/>
+<img src="https://img.shields.io/badge/-%20-FFBD2E?style=flat-square" height="13"/>
+<img src="https://img.shields.io/badge/-%20-27C93F?style=flat-square" height="13"/>
+&nbsp;&nbsp;<code>vikas@dev-shell:~$</code>
+</p>
 
-  - "Open-Source Contributor — Wikimedia Foundation (VisualEditor/Cite patches, CampWiz NxT)"
-  - "Published Author — IRJMETS (Nov 2026)  |  
+```bash
+$ whoami
+> Vikas Subhas Kannur
+
+$ cat education.conf
+> B.E. Information Science & Engineering — Basaveshwar Engineering College
+> (2023–2027 | CGPA: 8.2)
+
+$ cat role.conf
+> Team Captain & UI/UX Developer @ Ricoz Innovation (building Telfay)
+
+$ cat location.conf
+> Bagalkot / Bengaluru, Karnataka, India
+
+$ grep -r "focus" ./skills/
+> Full-Stack Web Architecture
+> Agentic AI (LangGraph & MCP)
+> Swiss-Industrial UI/UX
+> Java DSA
+
+$ cat highlights.log
+> [1st Place] Web Sprint Hackathon — Innovatex 4.0 (200+ participants)
+> [Round-2 Qualifier] Cognizant Technoverse 2026 & Adobe University Hackathon 2026
+> [Open-Source] Wikimedia Foundation — VisualEditor/Cite patches, CampWiz NxT
+> [Published] IRJMETS (Nov 2026)  |  [Contributor] GSSoC '26 & SSOC Season 5
 ```
 
 <div align="center">
@@ -71,9 +94,9 @@ GitHub strips JS/CSS from README files, so every "3D" and animated element here 
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/output/github-profile-3d-contrib/profile-night-green.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/output/github-profile-3d-contrib/profile-green-animate.svg"/>
-  <img src="https://raw.githubusercontent.com/only-vikas/only-vikas/output/github-profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D isometric contribution skyline"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/output/profile-3d-contrib/profile-night-green.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/only-vikas/only-vikas/output/profile-3d-contrib/profile-green-animate.svg"/>
+  <img src="https://raw.githubusercontent.com/only-vikas/only-vikas/output/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D isometric contribution skyline"/>
 </picture>
 
 <br/><br/>
@@ -82,13 +105,13 @@ GitHub strips JS/CSS from README files, so every "3D" and animated element here 
 
 <br/>
 
-<img src="https://metrics.lowlighter.com/?template=classic&user=only-vikas&config.timezone=Asia%2FKolkata&base=header&plugin_isocalendar=true&plugin_isocalendar.duration=full-year&isocalendar.variant=3d&theme=dark" width="100%" alt="3D isometric calendar"/>
+<img src="https://raw.githubusercontent.com/only-vikas/only-vikas/output/profile-3d-contrib/profile-south.svg" width="100%" alt="3D isometric calendar"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=only-vikas&show_icons=true&theme=transparent&title_color=D9481E&icon_color=D9481E&text_color=F7F7F5&border_color=D9481E&hide_border=false&count_private=true" width="49%" alt="github stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=only-vikas&layout=donut-vertical&theme=transparent&title_color=D9481E&text_color=F7F7F5&border_color=D9481E&hide_border=false" width="26%" alt="top languages"/>
-<img src="https://streak-stats.demolab.com/?user=only-vikas&theme=transparent&border=D9481E&background=07090D00&ring=D9481E&fire=FF8C42&currStreakLabel=D9481E&sideLabels=F7F7F5&dates=8B8B8B" width="24%" alt="streak stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=only-vikas&show_icons=true&theme=dark&title_color=D9481E&icon_color=D9481E&text_color=F7F7F5&bg_color=07090D&hide_border=false&count_private=true" width="49%" alt="github stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=only-vikas&layout=donut-vertical&theme=dark&title_color=D9481E&text_color=F7F7F5&bg_color=07090D&hide_border=false" width="26%" alt="top languages"/>
+<img src="https://streak-stats.demolab.com/?user=only-vikas&theme=dark&background=07090D&border=D9481E&ring=D9481E&fire=FF8C42&currStreakLabel=D9481E" width="24%" alt="streak stats"/>
 </div>
 
 <div align="center">
@@ -350,3 +373,76 @@ Interactive diagnostic & automated control dashboard surfacing emitter-clogging,
 </div>
 
 ---
+
+<details>
+<summary>⚙️ <b>Setup instructions — screenshots & GitHub Actions (click to expand)</b></summary>
+
+### Screenshots
+Create `assets/screenshots/` in this repo and add your renamed PNGs so every `<img>` tag above resolves:
+`campus_os_project.png`, `Vatapi_project.png`, `oneatalas_pro.png`, `oneatalas_pro_1.png`, `queue_manage.png`, `dish_management.png`, `Forgefit.png`, `Transaction_manageme.png`, `youtube_notes_generator.png`, `campwiz_prj.png`, `Resiliguard_ai.png`, `watch_trade.png`, `caresync.png`, `Crypto_tracker.png`, `finova.png`, `pay_to_release.png`
+
+### Required GitHub Actions workflows
+Add both files below (`.github/workflows/profile-3d.yml` and `.github/workflows/snake.yml`) to this repository, then go to **Settings → Actions → General → Workflow permissions → Read and write permissions → Save**, and run each workflow once manually from the **Actions** tab. Within 1–2 minutes the 3D skyline and the green-square snake animation will go live.
+
+```yaml
+# .github/workflows/profile-3d.yml
+name: GitHub Profile 3D Contrib
+on:
+  schedule:
+    - cron: "0 18 * * *"   # 11:30 PM IST daily
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit & push 3D SVGs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-3d-contrib/
+          git diff --staged --quiet || git commit -m "chore: update 3D contribution charts"
+          git push
+```
+
+```yaml
+# .github/workflows/snake.yml
+name: Generate Contribution Snake
+on:
+  schedule:
+    - cron: "0 18 * * *"   # 11:30 PM IST daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+No further setup is needed for the stats/streak/trophy/metrics cards or the typing banner — those are hosted services that read your public GitHub data live on every page view.
+
+</details>
