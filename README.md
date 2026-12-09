@@ -49,16 +49,16 @@
 ## `01 // WHO I AM`
 
 ```yaml
-engineer:    "Vikas Subhas Kannur"
+engineer:    "Vikas  Kannur"
 location:    "Bagalkot / Bengaluru, Karnataka, India"
 education:   "B.E. Information Science & Engineering — Basaveshwar Engineering College (2023–2027 | CGPA: 8.2)"
 current:     "Team Captain & UI/UX Developer @ Ricoz Innovation (building Telfay)"
 focus:       ["Full-Stack Web Architecture", "Agentic AI (LangGraph & MCP)", "Swiss-Industrial UI/UX", "Java DSA"]
 highlights:
   - "1st Place among 200+ participants — Web Sprint Hackathon (Innovatex 4.0, Presidency University)"
-  - "Round-2 Qualifier — Cognizant Technoverse Hackathon 2026 & Adobe University Hackathon 2026"
+
   - "Open-Source Contributor — Wikimedia Foundation (VisualEditor/Cite patches, CampWiz NxT)"
-  - "Published Author — IRJMETS (Nov 2026)  |  Contributor — GSSoC '26 & SSOC Season 5"
+  - "Published Author — IRJMETS (Nov 2026)  |  
 ```
 
 <div align="center">
